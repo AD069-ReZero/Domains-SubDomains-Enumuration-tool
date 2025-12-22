@@ -1,0 +1,10 @@
+http://www.google.com
+http://images.google.com
+http://files.google.com
+http://shop.google.com
+http://blog.google.com
+http://store.google.com
+http://mail.google.com
+http://support.google.com
+http://help.google.com
+http://admin.google.com
